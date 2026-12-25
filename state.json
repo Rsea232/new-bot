@@ -1,158 +1,6 @@
 {
   "history": [
     {
-      "id": "76e1fe0b-338c-4afb-9da8-17d5bc9f2f33",
-      "ntitle": "ais new model breaking windows and then getting paid to fix them",
-      "title": "AI’s new model: Breaking windows and then getting paid to fix them",
-      "summary": "The cost of defending against proliferating cyber threats will eat into the tech’s much trumpeted economic gains",
-      "source": "Financial Times",
-      "ts": "2026-12-17T16:52:34"
-    },
-    {
-      "id": "9ee96d90-34c3-4b5c-ae53-c5740fb3bace",
-      "ntitle": "explodierte fabrik in serbien welche folgen hat das für die rüstung",
-      "title": "Explodierte Fabrik in Serbien: Welche Folgen hat das für die Rüstung?",
-      "summary": "Die Explosion in der Sprengstofffabrik in Baric hat fast das ganze Werk zerstört. Das hat nicht nur Folgen für die serbische Industrie - es könnte auch ein Rückschlag für die Aufrüstung Europas sein. Von Silke Hahne.",
-      "source": "Tagesschau",
-      "ts": "2026-12-17T16:52:40"
-    },
-    {
-      "id": "dbd41d4b-b8aa-4211-8cf3-01828e8eead9",
-      "ntitle": "exverkehrsminister scheuer zu bewährungsstrafe verurteilt",
-      "title": "Ex-Verkehrsminister Scheuer zu Bewährungsstrafe verurteilt",
-      "summary": "Ex-Verkehrsminister Scheuer zu Bewährungsstrafe verurteilt",
-      "source": "Tagesschau",
-      "ts": "2026-12-17T16:52:40"
-    },
-    {
-      "id": "28d1242a-23fc-4ad1-bfbf-76b3a0c59829",
-      "ntitle": "schwesig will heil  spd kürt kandidaten für parteivorsitz",
-      "title": "Schwesig will Heil - SPD kürt Kandidaten für Parteivorsitz",
-      "summary": "Schwesig will Heil - SPD kürt Kandidaten für Parteivorsitz",
-      "source": "Tagesschau",
-      "ts": "2026-12-17T16:52:40"
-    },
-    {
-      "id": "01734197-1a1f-4f73-bdaa-11d7e5d0eba5",
-      "ntitle": "der bundestag stärkt rechte von mieterinnen und mietern",
-      "title": "Der Bundestag stärkt Rechte von Mieterinnen und Mietern",
-      "summary": "Der Bundestag stärkt Rechte von Mieterinnen und Mietern",
-      "source": "Tagesschau",
-      "ts": "2026-12-17T16:52:40"
-    },
-    {
-      "id": "624206e9-89c7-4fb8-b65e-ed06f81fd7fc",
-      "ntitle": "nicole kohnert ard berlin zum vorschlag für die neue spddoppelspitze",
-      "title": "Nicole Kohnert, ARD Berlin, zum Vorschlag für die neue SPD-Doppelspitze",
-      "summary": "Nicole Kohnert, ARD Berlin, zum Vorschlag für die neue SPD-Doppelspitze",
-      "source": "Tagesschau",
-      "ts": "2026-12-17T16:52:40"
-    },
-    {
-      "id": "https://www.n-tv.de/politik/Dem-Ex-Verkehrsminister-fliegt-eine-Notluege-um-die-Ohren-id31655648.html",
-      "ntitle": "urteil gegen andreas scheuer dem exverkehrsminister fliegt eine notlüge um die ohren",
-      "title": "Urteil gegen Andreas Scheuer: Dem Ex-Verkehrsminister fliegt eine Notlüge um die Ohren",
-      "summary": "Anstatt die Wahrheit zu sagen und Kritik auszuhalten, entscheidet sich Andreas Scheuer vor sieben Jahren für den vermeintlich einfachen Weg. Dass die Folgen derart Fahrt aufnehmen, konnte er nicht ahnen.",
-      "source": "ntv",
-      "ts": "2026-12-17T16:52:40"
-    },
-    {
-      "id": "https://www.n-tv.de/ratgeber/Zinsen-weiter-rauf-was-das-fuer-Sie-bedeutet-id31655802.html",
-      "ntitle": "ezb wider die inflation zinsen weiter rauf  was das für sie bedeutet",
-      "title": "EZB wider die Inflation: Zinsen weiter rauf - was das für Sie bedeutet",
-      "summary": "Die Europäische Zentralbank hat erneut die Zinsen erhöht. Was für Sparer gute Nachrichten sind. Für Kreditnehmer sieht die Sache anders aus. Zum Beispiel bei der Immobilienfinanzierung. Alles Wissenswerte lesen Sie hier.",
-      "source": "ntv",
-      "ts": "2026-12-17T16:52:40"
-    },
-    {
-      "id": "https://www.n-tv.de/wirtschaft/EZB-erhoeht-Leitzins-wegen-hoher-Inflation-auf-2-75-Prozent-id31656766.html",
-      "ntitle": "dritte anhebung in diesem jahr ezb erhöht leitzins wegen hoher inflation auf 275 prozent",
-      "title": "Dritte Anhebung in diesem Jahr: EZB erhöht Leitzins wegen hoher Inflation auf 2,75 Prozent",
-      "summary": "Im November liegt die Inflation im Euroraum mit 3,7 Prozent weit über dem Ziel der Europäischen Zentralbank von zwei Prozent. Die Währungshüter reagieren mit der dritten Leitzins-Anhebung in diesem Jahr. Die restriktive Geldpolitik könnte im neuen Jahr weitergehen.",
-      "source": "ntv",
-      "ts": "2026-12-17T16:52:40"
-    },
-    {
-      "id": "https://www.n-tv.de/politik/Wie-Teilkrankschreibungen-im-Job-funktionieren-sollen-id31657094.html",
-      "ntitle": "reduktion der fehlzeiten wie teilkrankschreibungen im job funktionieren sollen",
-      "title": "Reduktion der Fehlzeiten: Wie Teilkrankschreibungen im Job funktionieren sollen",
-      "summary": "Deutsche Arbeitnehmer haben viele Fehlzeiten. Daran will die Bundesregierung mit Teilkrankschreibungen etwas ändern - nun gibt es auch Ideen, wie das in der Praxis aussehen soll. Demnach haben nicht nur Ärztinnen und Ärzte ein Mitspracherecht, sondern auch der Arbeitgeber.",
-      "source": "ntv",
-      "ts": "2026-12-17T16:52:40"
-    },
-    {
-      "id": "https://www.n-tv.de/panorama/Winter-2026-27-koennte-zum-Gluecksfall-werden-id31656916.html",
-      "ntitle": "nicht immer angenehm winter 202627 könnte zum glücksfall werden",
-      "title": "\"Nicht immer angenehm\": Winter 2026/27 könnte zum Glücksfall werden",
-      "summary": "Es ist kurz vor Weihnachten und Schnee und Kälte sind mal wieder auf dem Rückzug. Ist das ein Omen für den gesamten Winter? Ntv-Meteorologe Paul Heger weiß mehr und wagt schon mal einen ersten vorsichtigen Blick ins neue Jahr.",
-      "source": "ntv",
-      "ts": "2026-12-17T16:52:40"
-    },
-    {
-      "id": "https://www.n-tv.de/politik/Ukraine-soll-Kamikaze-Drohnen-aus-Deutschland-erhalten-id31657100.html",
-      "ntitle": "auch bundeswehr setzt auf hx2 ukraine soll tausende kamikazedrohnen von helsing erhalten",
-      "title": "Auch Bundeswehr setzt auf HX-2: Ukraine soll Tausende Kamikaze-Drohnen von Helsing erhalten",
-      "summary": "In der Ukraine werden jedes Jahr Millionen von Drohnen produziert. Dem Land macht in diesem Bereich keiner etwas vor. Dennoch setzt Kiew mitunter auch auf Auslandsentwicklungen. Eine davon kommt aus Deutschland.",
-      "source": "ntv",
-      "ts": "2026-12-17T16:52:40"
-    },
-    {
-      "id": "https://www.n-tv.de/politik/Premier-Burnham-will-britisches-House-of-Lords-ersetzen-id31656408.html",
-      "ntitle": "gewaltige verfassungsänderung premier burnham will britisches house of lords ersetzen",
-      "title": "Gewaltige Verfassungsänderung: Premier Burnham will britisches House of Lords ersetzen",
-      "summary": "Das britische Oberhaus wirkt an Gesetzen mit, obwohl seine Mitglieder nicht vom Volk gewählt werden. Premierminister Burnham will diese jahrhundertealte Ordnung beenden, doch dafür benötigt er auch die Zustimmung der Kammer, die abgeschafft werden soll.",
-      "source": "ntv",
-      "ts": "2026-12-17T16:52:40"
-    },
-    {
-      "id": "https://www.n-tv.de/politik/Waffenlobby-warnt-vor-Entgleisung-der-inneren-Sicherheit-id31655182.html",
-      "ntitle": "einfuhr illegaler waffen waffenlobby warnt vor entgleisung der inneren sicherheit",
-      "title": "Einfuhr illegaler Waffen: Waffenlobby warnt vor \"Entgleisung\" der inneren Sicherheit",
-      "summary": "Gerade erst wurde in Berlin ein Mann auf offener Straße erschossen. Fast täglich kommt es in Deutschland inzwischen zu Vorfällen mit Schusswaffen. Ausgerechnet die Waffenlobby wirft den Sicherheitsbehörden vor, das Problem nicht in den Griff zu bekommen.",
-      "source": "ntv",
-      "ts": "2026-12-17T16:52:40"
-    },
-    {
-      "id": "6b23fb25551c32674851f995",
-      "ntitle": "vermisster junge in remscheid  zehnjähriger war eine nacht in der gewalt eines sexualstraftäters",
-      "title": "Vermisster Junge in Remscheid – Zehnjähriger war eine Nacht in der Gewalt eines Sexualstraftäters",
-      "summary": "Eine Passantin fand den vermissten Zehnjährigen am Donnerstag auf einem Gehweg. Der Junge hatte die Nacht in der Wohnung eines vorbestraften Sexualstraftäters verbracht – der 55-Jährige wurde festgenommen.",
-      "source": "WELT",
-      "ts": "2026-12-17T16:52:40"
-    },
-    {
-      "id": "6b23f35a551c32674851f85f",
-      "ntitle": "israel und deutschland unterzeichnen raketendeal über 42 milliarden euro",
-      "title": "Israel und Deutschland unterzeichnen Raketendeal über 4,2 Milliarden Euro",
-      "summary": "Die Bundeswehr erhält Präzisionsraketen aus Israel mit bis zu 150 Kilometern Reichweite. Zugleich bauen die Rüstungsfirmen Elbit und Diehl eine gemeinsame Produktionsinfrastruktur in Deutschland auf.",
-      "source": "WELT",
-      "ts": "2026-12-17T16:52:40"
-    },
-    {
-      "id": "6b2158f60a225cf940a82fe6",
-      "ntitle": "jetzt will deutschland putins öltanker notfalls entern lassen",
-      "title": "Jetzt will Deutschland Putins Öltanker notfalls entern lassen",
-      "summary": "Andere Ostseeanrainer bringen russische Tanker bereits auf – aber die Bundesregierung streitet noch über eine härtere Gangart. Nun kündigt Innenminister Dobrindt (CSU) ein entschlosseneres Vorgehen an.",
-      "source": "WELT",
-      "ts": "2026-12-17T16:52:40"
-    },
-    {
-      "id": "6b23ad362f70ce7336a31203",
-      "ntitle": "diese menschen entscheiden über das neue staatsoberhaupt",
-      "title": "Diese Menschen entscheiden über das neue Staatsoberhaupt",
-      "summary": "Ende Januar wählen die 1260 Mitglieder der Bundesversammlung ein neues Staatsoberhaupt. Welche Prominenten dabei sind und ob die Favoritin Ilse Aigner sich selbst wählen kann – finden Sie es heraus in unserem interaktiven Tool.",
-      "source": "WELT",
-      "ts": "2026-12-17T16:52:40"
-    },
-    {
-      "id": "6b21519904944194581be3ca",
-      "ntitle": "der deutsche premiummarkt ist vielleicht der schwierigste der welt",
-      "title": "„Der deutsche Premiummarkt ist vielleicht der schwierigste der Welt“",
-      "summary": "Der chinesische Autobauer BYD wächst in Deutschland rasant. Deutschland-Chef Lars Bialkowski spricht über den Angriff auf Mercedes und BMW, Kampfpreise und neue Fabriken in Europa.",
-      "source": "WELT",
-      "ts": "2026-12-17T16:52:40"
-    },
-    {
       "id": "92ab8c7d-4e33-4eec-8441-c62eed4ff354",
       "ntitle": "auch ussenat überstimmt trumps epsteinveto",
       "title": "Auch US-Senat überstimmt Trumps Epstein-Veto",
@@ -3175,6 +3023,150 @@
       "summary": "Altkanzler Gerhard Schröder wirbt zu Weihnachten für Dialog und Frieden, ohne Russland oder Putin zu nennen. FDP-Politikerin Marie-Agnes Strack-Zimmermann sieht darin eine Verhöhnung der Opfer.",
       "source": "WELT",
       "ts": "2026-12-25T15:43:28"
+    },
+    {
+      "id": "65b6ab0a-cc57-4639-9057-2bc020f4b25e",
+      "ntitle": "finnischer grenzschutz es handelt sich um einen russischen marschflugkörper",
+      "title": "Finnischer Grenzschutz: \"Es handelt sich um einen russischen Marschflugkörper\"",
+      "summary": "Nach Angaben des finnischen Grenzschutzes handelt es sich bei dem abgeschossenen Flugobjekt um einen russischen Marschflugkörper. Sein Land sei militärisch nicht bedroht gewesen, der Vorfall sei aber äußerst ernst, sagte Präsident Stubb. Von C. Stichler.",
+      "source": "Tagesschau",
+      "ts": "2026-12-25T21:15:28"
+    },
+    {
+      "id": "17b8d484-6bcf-4f79-97c5-5b28d856718c",
+      "ntitle": "weihnachtsansprache des bundespräsidenten steinmeier",
+      "title": "Weihnachtsansprache des Bundespräsidenten Steinmeier",
+      "summary": "Weihnachtsansprache des Bundespräsidenten Steinmeier",
+      "source": "Tagesschau",
+      "ts": "2026-12-25T21:15:28"
+    },
+    {
+      "id": "df61d8a9-66b7-49cf-aa46-61dcde114317",
+      "ntitle": "russland und die ukraine werfen sich gegenseitig verstöße gegen vereinbarte waffenruhe vor",
+      "title": "Russland und die Ukraine werfen sich gegenseitig Verstöße gegen vereinbarte Waffenruhe vor",
+      "summary": "Russland und die Ukraine werfen sich gegenseitig Verstöße gegen vereinbarte Waffenruhe vor",
+      "source": "Tagesschau",
+      "ts": "2026-12-25T21:15:28"
+    },
+    {
+      "id": "4a99ac98-8a78-4e2d-88ba-f0f04c5bf7e1",
+      "ntitle": "mariia fedorova ard kiew zu den verstößen gegen die vereinbarte waffenruhe",
+      "title": "Mariia Fedorova, ARD Kiew, zu den Verstößen gegen die vereinbarte Waffenruhe",
+      "summary": "Mariia Fedorova, ARD Kiew, zu den Verstößen gegen die vereinbarte Waffenruhe",
+      "source": "Tagesschau",
+      "ts": "2026-12-25T21:15:28"
+    },
+    {
+      "id": "0d2f47af-6412-4318-874c-209042777b99",
+      "ntitle": "finnland wirft russland luftraumverletzung vor",
+      "title": "Finnland wirft Russland Luftraumverletzung vor",
+      "summary": "Finnland wirft Russland Luftraumverletzung vor",
+      "source": "Tagesschau",
+      "ts": "2026-12-25T21:15:28"
+    },
+    {
+      "id": "93c980f5-0bb1-4752-9e31-7adb107368e8",
+      "ntitle": "papst leo xiv hält seine weihnachtsbotschaft und spendet den segen urbi et orbi",
+      "title": "Papst Leo XIV. hält seine Weihnachtsbotschaft und spendet den Segen \"Urbi et Orbi\"",
+      "summary": "Papst Leo XIV. hält seine Weihnachtsbotschaft und spendet den Segen \"Urbi et Orbi\"",
+      "source": "Tagesschau",
+      "ts": "2026-12-25T21:15:28"
+    },
+    {
+      "id": "https://www.n-tv.de/wirtschaft/Der-Apple-Gruender-der-fuer-2300-Dollar-ging-id31635209.html",
+      "ntitle": "fußnote in der geschichte der applegründer der für 2300 dollar ging",
+      "title": "\"Fußnote in der Geschichte\": Der Apple-Gründer, der für 2300 Dollar ging",
+      "summary": "Ron Wayne ist neben Steve Jobs und Steve Wozniak der dritte Gründer von Apple. Nach wenigen Tagen stieg er wieder aus – eine Entscheidung, die ihn für den Rest seines Lebens begleitet. Doch Wayne besteht darauf, alles richtig gemacht zu haben.",
+      "source": "ntv",
+      "ts": "2026-12-25T21:15:28"
+    },
+    {
+      "id": "https://www.n-tv.de/politik/Iris-T-aus-Deutschland-ist-nicht-nur-eine-Waffe-id31669224.html",
+      "ntitle": "bedeutung nimmt weiter zu irist aus deutschland ist nicht nur eine waffe",
+      "title": "Bedeutung nimmt weiter zu: Iris-T aus Deutschland ist \"nicht nur eine Waffe\"",
+      "summary": "Seit über vier Jahren setzt die Ukraine von Deutschland gelieferte Iris-T-Flugabwehrsysteme des baden-württembergischen Herstellers Diehl Defence ein. In diesem Monat ist ein weiteres Exemplar hinzugekommen, genau wie zusätzliche Flugabwehrraketen. Auch in Europa finden sich immer mehr Abnehmer.",
+      "source": "ntv",
+      "ts": "2026-12-25T21:15:28"
+    },
+    {
+      "id": "https://www.n-tv.de/panorama/Explosion-in-saechsischem-Wohnhaus-verletzt-zehn-Menschen-id31679077.html",
+      "ntitle": "polizei findet pyrotechnik explosion in sächsischem wohnhaus verletzt zehn menschen",
+      "title": "Polizei findet Pyrotechnik: Explosion in sächsischem Wohnhaus verletzt zehn Menschen",
+      "summary": "In der Weihnachtsnacht erschüttert eine Explosion ein Wohnhaus im Erzgebirgskreis. Mindestens zehn Hausbewohner werden verletzt, zwei davon schwer. Die Polizei untersucht, ob fahrlässiges oder womöglich vorsätzliches Handeln die Detonation verursacht hat.",
+      "source": "ntv",
+      "ts": "2026-12-25T21:15:28"
+    },
+    {
+      "id": "https://www.n-tv.de/politik/Mutter-und-Kind-aus-Syrien-harren-weiter-am-Flughafen-aus-id31679156.html",
+      "ntitle": "trotz aufforderung durch un mutter und kind aus syrien harren weiter am flughafen aus",
+      "title": "Trotz Aufforderung durch UN: Mutter und Kind aus Syrien harren weiter am Flughafen aus",
+      "summary": "Seit Wochen werden eine Mutter und ihre vierjährige Tochter am Münchner Flughafen festgehalten. Zuletzt hatte auch ein UN-Ausschuss aufgefordert, die Familie aus Syrien einreisen zu lassen.",
+      "source": "ntv",
+      "ts": "2026-12-25T21:15:28"
+    },
+    {
+      "id": "6b2ebb76a11b8fcd31848fe8",
+      "ntitle": "frau folgt navi und steuert auto in see  beifahrer stirbt",
+      "title": "Frau folgt Navi und steuert Auto in See – Beifahrer stirbt",
+      "summary": "Der rund 85 Jahre alte Mann kam bei dem Unfall ums Leben. Eine weitere Beifahrerin wurde reanimiert und in ein Krankenhaus gebracht. Die 60-jährige Fahrerin berichtet anschließend der Polizei, wie ihr Auto auf dem Weg in ein Restaurant im See landete.",
+      "source": "WELT",
+      "ts": "2026-12-25T21:15:28"
+    },
+    {
+      "id": "6b2eb5d91810bd3057bd3002",
+      "ntitle": "lebenslanger pranger  grüne und linke wollen öffentlichkeitsfahndung für kleinkriminelle stoppen",
+      "title": "„Lebenslanger Pranger“ – Grüne und Linke wollen Öffentlichkeitsfahndung für Kleinkriminelle stoppen",
+      "summary": "Laut Strafprozessordnung dürfen Fotos von gesuchten Tatverdächtigen nur bei Straftaten „von erheblicher Bedeutung“ veröffentlicht werden. Grüne und Linke fordern ein Ende des Fotoprangers bei geringen Vergehen.",
+      "source": "WELT",
+      "ts": "2026-12-25T21:15:28"
+    },
+    {
+      "id": "6b2ea8175a25007e0a36b522",
+      "ntitle": "bundespolizei versucht trotz unforderung syrerin und tochter abzuschieben  und scheitert erneut",
+      "title": "Bundespolizei versucht trotz UN-Forderung, Syrerin und Tochter abzuschieben – und scheitert erneut",
+      "summary": "Die syrische Mutter und ihre vierjährige Tochter harren seit Wochen am Münchner Flughafen aus. Obwohl die UN ihre Freilassung und die Zusammenführung mit dem Vater fordern, unternimmt die Bundespolizei an Heiligabend einen weiteren Abschiebeversuch.",
+      "source": "WELT",
+      "ts": "2026-12-25T21:15:28"
+    },
+    {
+      "id": "6b2e9d71a11b8fcd31848e6d",
+      "ntitle": "eierwurf beim krippenspiel  mann stört gottesdienst und attackiert kinder in kirche",
+      "title": "Eierwurf beim Krippenspiel – Mann stört Gottesdienst und attackiert Kinder in Kirche",
+      "summary": "Der 41-Jährige störte zuerst verbal den Weihnachtsgottesdienst in einer Kirche im sächsischen Großenhain, dann flogen während des Krippenspiels Eier. Ein Junge wurde am Bein getroffen. Die Kinder spielten anschließend tapfer weiter.",
+      "source": "WELT",
+      "ts": "2026-12-25T21:15:28"
+    },
+    {
+      "id": "6b296bfe369371d2290f0e6a",
+      "ntitle": "perfekt für besserwisser  diese brille ist ein faktenchecker vor dem auge",
+      "title": "„Perfekt für Besserwisser“ – Diese Brille ist ein Faktenchecker vor dem Auge",
+      "summary": "Die Even Realities G2 sieht aus wie eine gewöhnliche Designerbrille. Tatsächlich blendet sie Übersetzungen, Nachrichten und KI-Antworten direkt ins Sichtfeld ein. Im Test überrascht vor allem eine Funktion, die Gespräche auf völlig neue Weise begleitet.",
+      "source": "WELT",
+      "ts": "2026-12-25T21:15:28"
+    },
+    {
+      "id": "6b2e8f20a11b8fcd31848dec",
+      "ntitle": "malediven verbieten öffentliche weihnachten",
+      "title": "Malediven verbieten öffentliche Weihnachten",
+      "summary": "Weihnachtsbäume, Kostüme und öffentliche Musikveranstaltungen sind auf den Malediven verboten. Die Regierung beruft sich auf den islamischen Charakter des Inselstaates und droht bei Verstößen mit rechtlichen Konsequenzen.",
+      "source": "WELT",
+      "ts": "2026-12-25T21:15:28"
+    },
+    {
+      "id": "6b2dadfb5a25007e0a36a9ee",
+      "ntitle": "harry potter hat endlich eine persönlichkeit",
+      "title": "Harry Potter hat endlich eine Persönlichkeit",
+      "summary": "Es gab viele Gründe, warum die Neuverfilmung von „Harry Potter“ eine schlechte Idee ist. Nach den ersten beiden Folgen muss man jedoch glücklich feststellen: Die Welt, in der eine ganze Generation aufgewachsen ist, war noch längst nicht auserzählt.",
+      "source": "WELT",
+      "ts": "2026-12-25T21:15:28"
+    },
+    {
+      "id": "6b2e868655532e93603c48ca",
+      "ntitle": "33000 afghanen kamen ohne sicherheitsinterview nach deutschland nur jeder achte war ortskraft",
+      "title": "33.000 Afghanen kamen ohne Sicherheitsinterview nach Deutschland, nur jeder Achte war Ortskraft",
+      "summary": "Seit 2021 hat Deutschland Zehntausende Afghanen über Aufnahmeprogramme ins Land geholt. Doch nur ein Bruchteil wurde zuvor von deutschen Sicherheitsbeamten überprüft. Neue Zahlen des Bundesinnenministeriums zeigen das Ausmaß der Lücke.",
+      "source": "WELT",
+      "ts": "2026-12-25T21:15:28"
     }
   ],
   "breaking_seen": [
@@ -3207,8 +3199,8 @@
   "last_run": {
     "digest_morning": "2026-12-25",
     "digest_noon": "2026-12-25",
-    "digest_evening": "2026-12-24",
-    "daily": "2026-12-24",
+    "digest_evening": "2026-12-25",
+    "daily": "2026-12-25",
     "weekly": "2026-W51"
   }
 }
