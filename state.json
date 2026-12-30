@@ -1,294 +1,6 @@
 {
   "history": [
     {
-      "id": "8eb046bc-a980-4329-8588-0d9609b016a6",
-      "ntitle": "absage an prüfung von afdverbotsverfahren kritik an kanzler merz",
-      "title": "Absage an Prüfung von AfD-Verbotsverfahren: Kritik an Kanzler Merz",
-      "summary": "Das Ringen um ein mögliches AfD-Verbotsverfahren geht weiter: Bundeskanzler Merz lehnt die vom Bundesrat geforderte Prüfung ab - und erntet dafür scharfe Kritik aus mehreren Parteien.",
-      "source": "Tagesschau",
-      "ts": "2026-12-22T16:57:12"
-    },
-    {
-      "id": "1fd8cf71-cee2-4160-a790-af026ac51f49",
-      "ntitle": "kommentar merz sagt das falsche zur falschen zeit am falschen ort",
-      "title": "Kommentar: Merz sagt das Falsche zur falschen Zeit am falschen Ort",
-      "summary": "Statt mit anderen Demokraten hinter verschlossenen Türen über den richtigen Weg zu streiten, erteilt Merz per Podcast eine Absage an die Bund-Länder-Gruppe. Es ist das Falsche zur falschen Zeit am falschen Ort, meint Georg Schwarte.",
-      "source": "Tagesschau",
-      "ts": "2026-12-22T16:57:12"
-    },
-    {
-      "id": "50f814ed-7ee7-498a-b771-70560f166fc4",
-      "ntitle": "spanische weihnachtslotterie 29 milliarden euro bei el gordo verlost",
-      "title": "Spanische Weihnachtslotterie: 2,9 Milliarden Euro bei \"El Gordo\" verlost",
-      "summary": "Spanische Weihnachtslotterie: 2,9 Milliarden Euro bei \"El Gordo\" verlost",
-      "source": "Tagesschau",
-      "ts": "2026-12-22T16:57:12"
-    },
-    {
-      "id": "417c1a82-c56f-4cc2-a5ff-f1d3f37acc45",
-      "ntitle": "melanie böff hr zu den steigenden preisen auf dem wohnungsmarkt",
-      "title": "Melanie Böff, HR, zu den steigenden Preisen auf dem Wohnungsmarkt",
-      "summary": "Melanie Böff, HR, zu den steigenden Preisen auf dem Wohnungsmarkt",
-      "source": "Tagesschau",
-      "ts": "2026-12-22T16:57:12"
-    },
-    {
-      "id": "040edf63-1cb2-4be2-be98-c31c5699b341",
-      "ntitle": "usregierung will sitz des roten kreuzes verkaufen",
-      "title": "US-Regierung will Sitz des Roten Kreuzes verkaufen",
-      "summary": "US-Regierung will Sitz des Roten Kreuzes verkaufen",
-      "source": "Tagesschau",
-      "ts": "2026-12-22T16:57:12"
-    },
-    {
-      "id": "dd35a37e-7830-48b7-adc0-e6b76a7a7f7f",
-      "ntitle": "michel krasenbrink ard berlin mit einer bilanz der reformvorhaben der schwarzroten koalition",
-      "title": "Michel Krasenbrink, ARD Berlin, mit einer Bilanz der Reformvorhaben der schwarz-roten Koalition",
-      "summary": "Michel Krasenbrink, ARD Berlin, mit einer Bilanz der Reformvorhaben der schwarz-roten Koalition",
-      "source": "Tagesschau",
-      "ts": "2026-12-22T16:57:12"
-    },
-    {
-      "id": "0c8c7437-157a-417b-8386-a16fa0e630ac",
-      "ntitle": "nach ruhe sieht das nicht aus nicole kohnert ard berlin zu kanzler merz nein zu bundländerag für afdprüfung",
-      "title": "\"Nach Ruhe sieht das nicht aus\", Nicole Kohnert, ARD Berlin, zu Kanzler Merz' Nein zu Bund-Länder-AG für AfD-Prüfung",
-      "summary": "\"Nach Ruhe sieht das nicht aus\", Nicole Kohnert, ARD Berlin, zu Kanzler Merz' Nein zu Bund-Länder-AG für AfD-Prüfung",
-      "source": "Tagesschau",
-      "ts": "2026-12-22T16:57:12"
-    },
-    {
-      "id": "https://www.n-tv.de/politik/politik_kommentare/Merz-sieht-ueberall-nur-Naegel-Das-ist-gefaehrlich-id31672297.html",
-      "ntitle": "wer nur einen hammer hat merz sieht überall nur nägel das ist gefährlich",
-      "title": "Wer nur einen Hammer hat: Merz sieht überall nur Nägel. Das ist gefährlich.",
-      "summary": "Kanzler Merz keilte in Florida gegen Putin-Bückling Lawrow, dass es eine Wonne war. Jetzt haut er die Länderinitiative, gemeinsam einen AfD-Verbots-Antrag zu prüfen, zu Klump. Das widerspricht seinem eigenen Argument und birgt ein Risiko.",
-      "source": "ntv",
-      "ts": "2026-12-22T16:57:12"
-    },
-    {
-      "id": "https://www.n-tv.de/politik/Die-Koalition-und-der-Kanzler-erfreuen-sich-etwas-groesserer-Beliebtheit-id31671738.html",
-      "ntitle": "rtlntvtrendbarometer die koalition und der kanzler erfreuen sich etwas größerer beliebtheit",
-      "title": "RTL/ntv-Trendbarometer: Die Koalition und der Kanzler erfreuen sich etwas größerer Beliebtheit",
-      "summary": "Die AfD gibt nach ihrem Rekordwert aus der Vorwoche wieder etwas ab. Union und SPD profitieren leicht, auch Merz wird etwas beliebter. Dennoch bleibt die Regierung im Umfragetief. Für die Linke geht es leicht bergab.",
-      "source": "ntv",
-      "ts": "2026-12-22T16:57:12"
-    },
-    {
-      "id": "https://www.n-tv.de/politik/100-000-Euro-Grenze-bei-Elternunterhalt-bleibt-id31671302.html",
-      "ntitle": "karlsruhe weist klage zurück 100000eurogrenze bei elternunterhalt bleibt",
-      "title": "Karlsruhe weist Klage zurück: 100.000-Euro-Grenze bei Elternunterhalt bleibt",
-      "summary": "Seit 2020 müssen erwachsene Kinder nur dann für Sozialhilfekosten ihrer pflegebedürftigen Eltern aufkommen, wenn sie mehr als 100.000 Euro brutto im Jahr verdienen. Dagegen klagen mehrere Städte und Kreise. Erfolglos, wie sich nun zeigt.",
-      "source": "ntv",
-      "ts": "2026-12-22T16:57:12"
-    },
-    {
-      "id": "https://www.n-tv.de/politik/Was-die-Menschen-2027-von-der-Bundesregierung-erwarten-id31671824.html",
-      "ntitle": "politische neujahrswünsche was die menschen 2027 von der bundesregierung erwarten",
-      "title": "Politische Neujahrswünsche: Was die Menschen 2027 von der Bundesregierung erwarten",
-      "summary": "Mehr Bürgernähe, eine stärkere Wirtschaft, weniger leere Versprechen: Das erwarten die Deutschen von der Bundesregierung im neuen Jahr. Bei einigen Themen gehen die Meinungen auseinander. Zwischen neuen und alten Bundesländern, aber auch nach Parteilinie.",
-      "source": "ntv",
-      "ts": "2026-12-22T16:57:12"
-    },
-    {
-      "id": "https://www.n-tv.de/politik/Sachsen-Anhalt-leitet-Ausstieg-aus-Rundfunkvertraegen-ein-id31672230.html",
-      "ntitle": "siegmund gibt arbeitsauftrag sachsenanhalt leitet ausstieg aus rundfunkverträgen ein",
-      "title": "Siegmund gibt Arbeitsauftrag: Sachsen-Anhalt leitet Ausstieg aus Rundfunkverträgen ein",
-      "summary": "Die AfD-Landesregierung in Magdeburg macht Ernst mit ihren Plänen gegen den öffentlich-rechtlichen Rundfunk. Ministerpräsident Ulrich Siegmund unterzeichnet den Arbeitsauftrag zur Vertragskündigung. Ein Zustimmungsgesetz soll im Januar den Landtag passieren.",
-      "source": "ntv",
-      "ts": "2026-12-22T16:57:12"
-    },
-    {
-      "id": "https://www.n-tv.de/wirtschaft/Russland-kauft-offenbar-in-Europa-hergestelltes-Benzin-id31672099.html",
-      "ntitle": "um mangel abzuwenden russland kauft offenbar in europa hergestelltes benzin",
-      "title": "Um Mangel abzuwenden: Russland kauft offenbar in Europa hergestelltes Benzin",
-      "summary": "Ukrainische Angriffe auf Raffinerien haben Russlands Treibstoffproduktion schwer getroffen. Das Land muss Benzin und Diesel importieren. Offenbar gelangt auch europäisches Benzin über Marokko nach Russland. Hinter dem Handel steckt eine Entwicklung, die sich an deutschen Tankstellen bemerkbar macht.",
-      "source": "ntv",
-      "ts": "2026-12-22T16:57:12"
-    },
-    {
-      "id": "https://www.n-tv.de/politik/Selenskyj-Eigene-ballistische-Rakete-erfolgreich-eingesetzt-id31671529.html",
-      "ntitle": "gegen militärisches ziel selenskyj eigene ballistische rakete erfolgreich eingesetzt",
-      "title": "Gegen \"militärisches Ziel\": Selenskyj: Eigene ballistische Rakete erfolgreich eingesetzt",
-      "summary": "Für die Ukraine wäre es ein großer Schritt nach vorn: Nach eigenen Angaben setzt das Land eine selbst entwickelte taktische ballistische Rakete ein. Präsident Selenskyj spricht vom \"ersten zu 100 Prozent erfolgreichen Treffer\" mit dieser.",
-      "source": "ntv",
-      "ts": "2026-12-22T16:57:12"
-    },
-    {
-      "id": "https://www.n-tv.de/politik/Mitte-Links-Opposition-schliesst-die-Reihen-und-tritt-gegen-Meloni-an-id31672665.html",
-      "ntitle": "auf programm verständigt mittelinksopposition schließt die reihen und tritt gegen meloni an",
-      "title": "Auf Programm verständigt: Mitte-Links-Opposition schließt die Reihen und tritt gegen Meloni an",
-      "summary": "Am Ende klemmte es in der Ukraine-Frage und bei einer Reichensteuer. In beiden Fällen findet das Mitte-Links-Lager in Italien einen Kompromiss. Nun muss noch geklärt werden, mit welchem Kandidaten der Zusammenschluss gegen Regierungschefin Meloni antreten will.",
-      "source": "ntv",
-      "ts": "2026-12-22T16:57:12"
-    },
-    {
-      "id": "6b2a93ee25b94238ad838ca2",
-      "ntitle": "die rote linie ist klar  keine koalition mit der afd",
-      "title": "„Die rote Linie ist klar – keine Koalition mit der AfD“",
-      "summary": "Die CDU Sachsen-Anhalt hat eine Strategiekommission eingesetzt, um Lösungen für ihren Umgang mit AfD und Linken zu finden. Ex-Innenminister Holger Stahlknecht soll die Kommission leiten und sagt: „Die Methoden, die AfD zu bekämpfen, haben nicht funktioniert.“",
-      "source": "WELT",
-      "ts": "2026-12-22T16:57:12"
-    },
-    {
-      "id": "6b2a392b9418357c2b2fc5cb",
-      "ntitle": "bruchlandung im ringen mit der afd",
-      "title": "Bruchlandung im Ringen mit der AfD",
-      "summary": "Kanzler Merz stoppt den Vorstoß der Länder zur Überprüfung der Voraussetzungen für ein AfD‑Verbot. Auch CDU-Kollegen sind verärgert. Die Zerrüttung ist gravierend.",
-      "source": "WELT",
-      "ts": "2026-12-22T16:57:12"
-    },
-    {
-      "id": "6b2a840c25b94238ad838a87",
-      "ntitle": "asylmissbrauch politisches schlagwort  bamf veröffentlicht spickzettel fürs weihnachtessen",
-      "title": "Asylmissbrauch? „Politisches Schlagwort“ – Bamf veröffentlicht „Spickzettel“ fürs Weihnachtessen",
-      "summary": "Am Weihnachtstisch geht es laut Bundesamt für Migration und Flüchtlinge auch um die richtige Sprache: Die Behörde stuft „Asylant*in“ und „Flüchtling“ negativ ein und empfiehlt je nach Status andere Begriffe.",
-      "source": "WELT",
-      "ts": "2026-12-22T16:57:12"
-    },
-    {
-      "id": "e3880beb-145f-4e4e-8e6d-334435a7889a",
-      "ntitle": "absage an bundländergruppe ist ein afdverbotsantrag jetzt vom tisch",
-      "title": "Absage an Bund-Länder-Gruppe: Ist ein AfD-Verbotsantrag jetzt vom Tisch?",
-      "summary": "Kanzler Merz und Innenminister Dobrindt stellen sich gegen die Einsetzung einer Bund-Länder-Arbeitsgruppe zur AfD. Wie es jetzt weitergehen könnte, welche Rolle die Länder spielen und wie belastbar die bisherigen Erkenntnisse sind.",
-      "source": "Tagesschau",
-      "ts": "2026-12-22T22:22:39"
-    },
-    {
-      "id": "9dac9752-85db-49f1-a899-a39de16f8122-SENDUNGSVIDEO",
-      "ntitle": "tagesschau 2000 uhr",
-      "title": "tagesschau 20:00 Uhr",
-      "summary": "Anschlag auf Rüstungsfirma in Südbaden vereitelt, Verfassungsgericht weist Beschwerde zu Pflegeheimkosten ab, Kanzler Merz spricht sich gegen Bund-Länder-Gruppe zur AfD-Prüfung aus, Lage der Menschen in Gaza, UNICEF Foto des Jahres, Diplomatin Pollard soll kommissarische UN-Generalsekretärin werden, Paketschwemme vor Weihnachten setzt Zusteller unter Druck, Weihnachtslotterie in Spanien, Das Wette",
-      "source": "Tagesschau",
-      "ts": "2026-12-22T22:22:39"
-    },
-    {
-      "id": "daf92637-131b-4eec-9218-016458cb0814",
-      "ntitle": "anschlagsversuch auf rüstungsfirma für drohnenteile in badenwürttemberg",
-      "title": "Anschlagsversuch auf Rüstungsfirma für Drohnenteile in Baden-Württemberg",
-      "summary": "Anschlagsversuch auf Rüstungsfirma für Drohnenteile in Baden-Württemberg",
-      "source": "Tagesschau",
-      "ts": "2026-12-22T22:22:39"
-    },
-    {
-      "id": "e4beb0ca-be35-4093-ab99-759b5fd43fd9",
-      "ntitle": "kanzler merz lehnt prüfung eines afdverbotsverfahrens durch bundländerag ab",
-      "title": "Kanzler Merz lehnt Prüfung eines AfD-Verbotsverfahrens durch Bund-Länder-AG ab",
-      "summary": "Kanzler Merz lehnt Prüfung eines AfD-Verbotsverfahrens durch Bund-Länder-AG ab",
-      "source": "Tagesschau",
-      "ts": "2026-12-22T22:22:39"
-    },
-    {
-      "id": "558cd4b6-45ff-44fc-8caa-a12f15701ccd",
-      "ntitle": "israels ministerpräsident eisenkot trifft uspräsident trump in florida",
-      "title": "Israels Ministerpräsident Eisenkot trifft US-Präsident Trump in Florida",
-      "summary": "Israels Ministerpräsident Eisenkot trifft US-Präsident Trump in Florida",
-      "source": "Tagesschau",
-      "ts": "2026-12-22T22:22:39"
-    },
-    {
-      "id": "https://www.n-tv.de/wissen/SpaceX-gelingt-beim-16-Starship-Testflug-Meilenstein-id31673582.html",
-      "ntitle": "greifarme fangen raketenstufen spacex gelingt beim 16 starshiptestflug meilenstein",
-      "title": "Greifarme fangen Raketenstufen: SpaceX gelingt beim 16. Starship-Testflug Meilenstein",
-      "summary": "Raumfahrtunternehmen SpaceX feiert einen spektakulären Erfolg. Erstmals landen Booster und obere Stufe einer Starship-Rakete wieder sicher am Startturm. Elon Musk spricht von einem \"Durchbruch\".",
-      "source": "ntv",
-      "ts": "2026-12-22T22:22:39"
-    },
-    {
-      "id": "https://www.n-tv.de/politik/Naechste-Enthuellungen-zu-Siegmunds-Staatskanzleichef-id31673214.html",
-      "ntitle": "tief im braunen sumpf nächste enthüllungen zu siegmunds staatskanzleichef nothdurft",
-      "title": "Tief im braunen Sumpf: Nächste Enthüllungen zu Siegmunds Staatskanzleichef Nothdurft",
-      "summary": "Sachsen-Anhalts Staatskanzleichef Laurens Nothdurft verbrachte viele Jahre in einer Organisation, die sich in der Tradition der Hitlerjugend sah. Distanziert hat er sich davon nicht. Mittlerweile kommt immer mehr über die Ansichten des AfD-Politikers zutage.",
-      "source": "ntv",
-      "ts": "2026-12-22T22:22:39"
-    },
-    {
-      "id": "https://www.n-tv.de/politik/Bericht-AfD-Justizminister-stellt-verurteilten-Gewalttaeter-als-Bueroleiter-ein-id31673552.html",
-      "ntitle": "linken demonstranten angefahren bericht afdjustizminister stellt verurteilten gewalttäter als büroleiter ein",
-      "title": "Linken Demonstranten angefahren: Bericht: AfD-Justizminister stellt verurteilten Gewalttäter als Büroleiter ein",
-      "summary": "Die Personalpolitik von Deutschlands erstem AfD-Ministerpräsidenten und seiner Landesregierung in Sachsen-Anhalt steht unter besonderer Beobachtung. Nach weiteren Enthüllungen über Staatskanzleichef Nothdurft rückt nun der Justizminister mit einer brisanten Personalie in den Fokus.",
-      "source": "ntv",
-      "ts": "2026-12-22T22:22:39"
-    },
-    {
-      "id": "https://www.n-tv.de/politik/Trump-will-Zentrale-des-Roten-Kreuzes-ins-Weisse-Haus-eingliedern-id31673340.html",
-      "ntitle": "historische immobilie trump will zentrale des roten kreuzes ins weiße haus eingliedern",
-      "title": "Historische Immobilie: Trump will Zentrale des Roten Kreuzes ins Weiße Haus eingliedern",
-      "summary": "Der Ostflügel des Weißen Hauses biete zu wenig Platz, beklagt Donald Trump. Deshalb plant der US-Präsident nun, seinen Amtssitz vergrößern zu lassen. Für die Erweiterung hat er eine Top-Immobilie in der Nachbarschaft im Blick.",
-      "source": "ntv",
-      "ts": "2026-12-22T22:22:39"
-    },
-    {
-      "id": "https://www.n-tv.de/politik/Ermittler-verhindern-Anschlag-auf-Ruestungsfirma-Zwei-Letten-verhaftet-id31672408.html",
-      "ntitle": "führt die spur nach moskau ermittler verhindern anschlag auf rüstungsfirma  zwei letten verhaftet",
-      "title": "Führt die Spur nach Moskau?: Ermittler verhindern Anschlag auf Rüstungsfirma - Zwei Letten verhaftet",
-      "summary": "Ein Rüstungsbetrieb im Markgräflerland fertigt Komponenten für ukrainische Drohnen. Zwei Männer aus Lettland sollen dort Material für Brandsätze versteckt haben. Die Behörden schließen Hintermänner in Russland nicht aus.",
-      "source": "ntv",
-      "ts": "2026-12-22T22:22:39"
-    },
-    {
-      "id": "https://www.n-tv.de/politik/Sachsen-Anhalt-setzt-Waffenverfahren-gegen-AfD-Mitglieder-aus-id31672625.html",
-      "ntitle": "ein stück weit entlasten sachsenanhalt setzt waffenverfahren gegen afdmitglieder aus",
-      "title": "\"Ein Stück weit entlasten\": Sachsen-Anhalt setzt Waffenverfahren gegen AfD-Mitglieder aus",
-      "summary": "Waffenbesitzer mit AfD-Nähe atmen in Sachsen-Anhalt auf: Ihre Verfahren werden vorerst gestoppt. Innenminister Büttner begründet den Schritt mit einer laufenden Neubewertung.",
-      "source": "ntv",
-      "ts": "2026-12-22T22:22:39"
-    },
-    {
-      "id": "https://www.n-tv.de/politik/Bundespolizei-setzt-ab-Januar-verstaerkt-auf-mobile-Grenzfahnder-id31673227.html",
-      "ntitle": "weniger feste kontrollpunkte bundespolizei setzt ab januar verstärkt auf mobile grenzfahnder",
-      "title": "Weniger feste Kontrollpunkte: Bundespolizei setzt ab Januar verstärkt auf mobile Grenzfahnder",
-      "summary": "Sinkende Asylzahlen verändern im neuen Jahr den Alltag an deutschen Grenzübergängen. Es soll weniger stationäre Grenzkontrollen geben, dafür aber mehr mobile Fahndungen. Zurückweisungen wird es weiter geben, betont das Innenministerium.",
-      "source": "ntv",
-      "ts": "2026-12-22T22:22:39"
-    },
-    {
-      "id": "6b2ae0a65a25007e0a368379",
-      "ntitle": "im alter von 59 jahren zeigt die dartslegende einen auftritt wie in guten alten zeiten",
-      "title": "Im Alter von 59 Jahren zeigt die Darts-Legende einen Auftritt wie in guten alten Zeiten",
-      "summary": "Raymond van Barneveld zeigt bei der Darts-WM noch einmal, was in ihm steckt. Er liefert einen magischen Satz. Auf der Bühne bricht ihm danach die Stimme. Er spricht an, dass es seine letzte WM sein könnte.",
-      "source": "WELT",
-      "ts": "2026-12-22T22:22:39"
-    },
-    {
-      "id": "6b2ad224c75a63fbfd66c9d8",
-      "ntitle": "denkmal für sein eigenes ego  trump will gelände des weißen hauses erweitern",
-      "title": "„Denkmal für sein eigenes Ego“ – Trump will Gelände des Weißen Hauses erweitern",
-      "summary": "Mit einem Ballsaal und einem geplanten Triumphbogen prägt Trump bereits Washington baulich. Jetzt will er auch den Hauptsitz des Roten Kreuzes neben dem Weißen Haus einbeziehen.",
-      "source": "WELT",
-      "ts": "2026-12-22T22:22:39"
-    },
-    {
-      "id": "6b2ad4f95a25007e0a3682eb",
-      "ntitle": "musk beendet die ära der wegwerfraketen  revolutionärer doppelcatch erstmals geglückt",
-      "title": "Musk beendet die Ära der Wegwerfraketen – revolutionärer „Doppel-Catch“ erstmals geglückt",
-      "summary": "Dem US-Raumfahrtunternehmen SpaceX ist es erstmals gelungen, beide Stufen seiner Starship-Rakete nach einem Flug wieder aufzufangen. Mit diesem „Doppel-Catch“ wird ein Lebenstraum des Multimilliardärs Musk Wirklichkeit.",
-      "source": "WELT",
-      "ts": "2026-12-22T22:22:39"
-    },
-    {
-      "id": "6b2aa1d325b94238ad838eca",
-      "ntitle": "hubertus heil verschweigt den preis des stillstands",
-      "title": "Hubertus Heil verschweigt den Preis des Stillstands",
-      "summary": "Kaum als SPD-Vorsitzender designiert, stellt Hubertus Heil schon die nächste Wirtschaftsreform infrage. Der Sozialdemokrat dürfte wissen, was das für jene bedeutet, die von ihrer Arbeit leben.",
-      "source": "WELT",
-      "ts": "2026-12-22T22:22:39"
-    },
-    {
-      "id": "6b2a2a60369371d2290f15cb",
-      "ntitle": "deal mit putin sonst kein schutz für die ukraine  trumps brutales ultimatum an europa",
-      "title": "Deal mit Putin, sonst kein Schutz für die Ukraine – Trumps brutales Ultimatum an Europa",
-      "summary": "Der US-Sondergesandte Kushner knüpft Sicherheitsgarantien für Kiew nach dem Krieg an eine Bedingung: Europa und Russland müssten sich zunächst auf eine neue Sicherheitsordnung einigen. In Europas Hauptstädten regt sich Widerstand.",
-      "source": "WELT",
-      "ts": "2026-12-22T22:22:39"
-    },
-    {
-      "id": "6b2ac8746ebbbb00ce2a32f5",
-      "ntitle": "amoktat an thüringer schule  17jähriger filmte offenbar vorbereitungen auf der toilette",
-      "title": "Amoktat an Thüringer Schule – 17-Jähriger filmte offenbar Vorbereitungen auf der Toilette",
-      "summary": "Der 17-jährige Tatverdächtige der Gewalttat von Mühlhausen sitzt in U-Haft. Nach bisherigen Erkenntnissen soll er die „Amoktat“ auf der Schultoilette vorbereitet und gefilmt haben. Auch von Mobbing im Vorfeld ist die Rede.",
-      "source": "WELT",
-      "ts": "2026-12-22T22:22:39"
-    },
-    {
       "id": "3729b0c3-97d1-479f-a276-f89bbb8c7b99",
       "ntitle": "schauspieler und regisseur clint eastwood mit 96 jahren gestorben",
       "title": "Schauspieler und Regisseur Clint Eastwood mit 96 Jahren gestorben",
@@ -2591,6 +2303,150 @@
       "summary": "Tausende Polizisten bereiten sich in Berlin auf eine möglicherweise gewalttätige Silvesternacht vor. Der Vorsitzende der Polizeigewerkschaft, Heiko Teggatz, kritisiert, dass die Politik aus den vergangenen Ausschreitungen nicht genug Konsequenzen gezogen habe.",
       "source": "WELT",
       "ts": "2026-12-30T16:29:39"
+    },
+    {
+      "id": "89878afc-59ca-4637-8c87-171f40d5cf91",
+      "ntitle": "börsenjahr 2026 ölpreise und ki geben die richtung vor",
+      "title": "Börsenjahr 2026: Ölpreise und KI geben die Richtung vor",
+      "summary": "2026 war ein wechselhaftes Jahr an der Börse. Rekordhochs trafen auf geopolitische Schocks, Inflations- und Zinsängste. Die KI-Branche erlebte ein Wechselbad der Gefühle. Von Till Bücker.",
+      "source": "Tagesschau",
+      "ts": "2026-12-30T22:38:27"
+    },
+    {
+      "id": "047d16f4-f7a0-4dce-a75c-afe8cd939cbd",
+      "ntitle": "insgesamt acht menschen sterben bei hauseinsturz in leverkusen",
+      "title": "Insgesamt acht Menschen sterben bei Hauseinsturz in Leverkusen",
+      "summary": "Insgesamt acht Menschen sterben bei Hauseinsturz in Leverkusen",
+      "source": "Tagesschau",
+      "ts": "2026-12-30T22:38:27"
+    },
+    {
+      "id": "1b7c68e5-dcc4-48e9-9a53-52c7346fafcf",
+      "ntitle": "uspräsident trump sucht unterstützung bei gästen aus lateinamerika für seinen angriff auf kuba",
+      "title": "US-Präsident Trump sucht Unterstützung bei Gästen aus Lateinamerika für seinen Angriff auf Kuba",
+      "summary": "US-Präsident Trump sucht Unterstützung bei Gästen aus Lateinamerika für seinen Angriff auf Kuba",
+      "source": "Tagesschau",
+      "ts": "2026-12-30T22:38:27"
+    },
+    {
+      "id": "98d70d84-4c04-451b-969d-ed2a2e20379d",
+      "ntitle": "mariekristin boese ard mexikostadt zu den entwicklungen auf kuba nach usangriff",
+      "title": "Marie-Kristin Boese, ARD Mexiko-Stadt, zu den Entwicklungen auf Kuba nach US-Angriff",
+      "summary": "Marie-Kristin Boese, ARD Mexiko-Stadt, zu den Entwicklungen auf Kuba nach US-Angriff",
+      "source": "Tagesschau",
+      "ts": "2026-12-30T22:38:27"
+    },
+    {
+      "id": "62d17b34-0508-413a-8d59-1f25096a12fc",
+      "ntitle": "russland greift die ukraine unvermindert weiter an",
+      "title": "Russland greift die Ukraine unvermindert weiter an",
+      "summary": "Russland greift die Ukraine unvermindert weiter an",
+      "source": "Tagesschau",
+      "ts": "2026-12-30T22:38:27"
+    },
+    {
+      "id": "4b12db8e-39de-4f17-9939-59aedb460932",
+      "ntitle": "geplanter brandanschlag auf rüstungsfirma bundesanwaltschaft übernimmt ermittlungen",
+      "title": "Geplanter Brandanschlag auf Rüstungsfirma: Bundesanwaltschaft übernimmt Ermittlungen",
+      "summary": "Geplanter Brandanschlag auf Rüstungsfirma: Bundesanwaltschaft übernimmt Ermittlungen",
+      "source": "Tagesschau",
+      "ts": "2026-12-30T22:38:27"
+    },
+    {
+      "id": "032953f0-449c-433e-b0c7-6ad66a56853b",
+      "ntitle": "lange schlangen an den tankstellen vor ende des tankrabatts zum jahreswechsel",
+      "title": "Lange Schlangen an den Tankstellen vor Ende des Tankrabatts zum Jahreswechsel",
+      "summary": "Lange Schlangen an den Tankstellen vor Ende des Tankrabatts zum Jahreswechsel",
+      "source": "Tagesschau",
+      "ts": "2026-12-30T22:38:27"
+    },
+    {
+      "id": "https://www.n-tv.de/politik/Wird-nicht-passieren-USA-stellen-radikale-Forderungen-an-Kuba-Geheimdienste-widersprechen-Trump-id31690769.html",
+      "ntitle": "wird nicht passieren usa stellen radikale forderungen an kuba geheimdienste widersprechen trump",
+      "title": "\"Wird nicht passieren\": USA stellen radikale Forderungen an Kuba, Geheimdienste widersprechen Trump",
+      "summary": "Seit rund einem Jahr sagt US-Präsident Trump, das politische System in Kuba stehe vor dem Zusammenbruch. Die US-Geheimdienste sind offenbar anderer Ansicht. Havannas Führung gibt bislang trotz härtester Sanktionen und teilweise radikaler Forderungen Washingtons nicht nach.",
+      "source": "ntv",
+      "ts": "2026-12-30T22:38:27"
+    },
+    {
+      "id": "https://www.n-tv.de/politik/Bundesregierung-haelt-US-Angriff-auf-Kuba-fuer-voelkerrechtswidrig-id31689959.html",
+      "ntitle": "nach bisherigen erkenntnissen bundesregierung hält usangriff auf kuba für völkerrechtswidrig",
+      "title": "Nach bisherigen Erkenntnissen: Bundesregierung hält US-Angriff auf Kuba für völkerrechtswidrig",
+      "summary": "Die Bundesregierung verschärft ihren Ton nach dem US-Angriff auf den Karibikstaat. Der Einsatz sei nach bisherigen Erkenntnissen nicht vom Völkerrecht gedeckt. Man fordere Diplomatie statt weiterer Eskalation.",
+      "source": "ntv",
+      "ts": "2026-12-30T22:38:27"
+    },
+    {
+      "id": "https://www.n-tv.de/politik/Trump-sieht-Friedenswillen-bei-Putin-dessen-Taten-sprechen-dagegen-id31690810.html",
+      "ntitle": "kremlchef ruft uspräsidenten an trump sieht friedenswillen bei putin  dessen taten sprechen dagegen",
+      "title": "Kremlchef ruft US-Präsidenten an: Trump sieht Friedenswillen bei Putin - dessen Taten sprechen dagegen",
+      "summary": "Wladimir Putin greift zum Hörer, und Donald Trump hat danach das Gefühl, dass der Kremlchef Frieden will. Zur selben Zeit fliegen russische Raketen und Drohnen auf ukrainische Städte. Diplomatisch könnte das Gespräch dennoch ein kleiner Schritt nach vorn sein.",
+      "source": "ntv",
+      "ts": "2026-12-30T22:38:27"
+    },
+    {
+      "id": "https://www.n-tv.de/wirtschaft/Russische-LNG-Tanker-stauen-sich-vor-norwegischer-Kueste-id31690258.html",
+      "ntitle": "treffen sanktionen ins schwarze russische lngtanker stauen sich vor norwegischer küste",
+      "title": "Treffen Sanktionen ins Schwarze?: Russische LNG-Tanker stauen sich vor norwegischer Küste",
+      "summary": "Im neuen Jahr dürfen EU-Staaten kein russisches Flüssigerdgas mehr importieren. Neue Absatzmärkte sind Moskau zufolge bereits gefunden. Eine Umweltorganisation meldet jedoch Probleme beim Beladen und beim Abtransport der LNG-Tanker.",
+      "source": "ntv",
+      "ts": "2026-12-30T22:38:27"
+    },
+    {
+      "id": "https://www.n-tv.de/politik/Baltische-Sender-boykottieren-Wiener-Neujahrskonzert-id31690849.html",
+      "ntitle": "russischer dirigent polarisiert baltische sender boykottieren wiener neujahrskonzert",
+      "title": "Russischer Dirigent polarisiert: Baltische Sender boykottieren Wiener Neujahrskonzert",
+      "summary": "Das Wiener Neujahrskonzert erfreut sich in Estland, Lettland und Litauen großer Beliebtheit. In diesem Jahr übertragen die baltischen Rundfunkanstalten das Konzert jedoch nicht. Stein des Anstoßes ist der russische Dirigent.",
+      "source": "ntv",
+      "ts": "2026-12-30T22:38:27"
+    },
+    {
+      "id": "https://www.n-tv.de/panorama/Haftbefehl-wegen-achtfachen-Mordes-nach-Hauseinsturz-in-Leverkusen-id31690557.html",
+      "ntitle": "tatverdächtiger in koma haftbefehl wegen achtfachen mordes nach hauseinsturz in leverkusen",
+      "title": "Tatverdächtiger in Koma: Haftbefehl wegen achtfachen Mordes nach Hauseinsturz in Leverkusen",
+      "summary": "Acht Menschen sind tot, nur vier überleben den Hauseinsturz in Leverkusen. Unter den Überlebenden ist der mutmaßliche Täter - ein 56-Jähriger, der ein Feuer gelegt und die Explosion herbeigeführt haben soll. Gegen ihn wird nun Haftbefehl wegen achtfachen Mordes erlassen. Verkündet werden kann dieser jedoch nicht.",
+      "source": "ntv",
+      "ts": "2026-12-30T22:38:27"
+    },
+    {
+      "id": "https://www.n-tv.de/panorama/Ermittler-werfen-18-jaehrigem-Autofahrer-Mord-vor-id31690964.html",
+      "ntitle": "tödlicher unfall an weihnachten ermittler werfen 18jährigem autofahrer mord vor",
+      "title": "Tödlicher Unfall an Weihnachten: Ermittler werfen 18-jährigem Autofahrer Mord vor",
+      "summary": "Am zweiten Weihnachtstag endet eine Fahrt auf der Autobahn in einer verheerenden Kollision. Ein Mann stirbt, fünf weitere Menschen werden verletzt. Der Verursacher - ein Fahranfänger - sitzt nun in Untersuchungshaft. Die Vorwürfe gegen ihn wiegen schwer.",
+      "source": "ntv",
+      "ts": "2026-12-30T22:38:27"
+    },
+    {
+      "id": "https://www.n-tv.de/panorama/Polizei-entdeckt-81-000-Feuerwerkskoerper-in-Dortmunder-Einfamilienhaus-id31690366.html",
+      "ntitle": "böllerverkauf im kinderzimmer polizei entdeckt 81000 feuerwerkskörper in dortmunder einfamilienhaus",
+      "title": "Böllerverkauf im Kinderzimmer: Polizei entdeckt 81.000 Feuerwerkskörper in Dortmunder Einfamilienhaus",
+      "summary": "Er war immerhin umtriebig: Kurz vor Silvester beobachtet die Polizei in Dortmund einen illegalen Verkauf von Feuerwerkskörpern. Als die Beamten anschließend das Haus des 18-Jährigen durchsuchen, staunen sie nicht schlecht. Im Keller sind zwei Tonnen Pyrotechnik gelagert.",
+      "source": "ntv",
+      "ts": "2026-12-30T22:38:27"
+    },
+    {
+      "id": "6b355e8a1a9bff423961cd1e",
+      "ntitle": "zu schnell unterwegs  lennart karl musste seinen führerschein abgeben",
+      "title": "Zu schnell unterwegs – Lennart Karl musste seinen Führerschein abgeben",
+      "summary": "Lennart Karl hatte drei Versuche benötigt, um die Theorieprüfung zu bestehen. Nun ist der 18-jährige Star des FC Bayern seinen Führerschein schon wieder los.",
+      "source": "WELT",
+      "ts": "2026-12-30T22:38:27"
+    },
+    {
+      "id": "6b3558b3a11b8fcd3184f90a",
+      "ntitle": "putin sendet neujahrsgrüße an den papst trump schröder  und nur einen euregierungschef",
+      "title": "Putin sendet Neujahrsgrüße an den Papst, Trump, Schröder – und nur einen EU-Regierungschef",
+      "summary": "Kurz vor dem Jahreswechsel hat Kreml-Chef Putin Neujahrsgrüße an Regierungschefs rund um den Globus übermittelt. Explizit wird dabei auch Altkanzler Schröder genannt.",
+      "source": "WELT",
+      "ts": "2026-12-30T22:38:27"
+    },
+    {
+      "id": "6b354983a11b8fcd3184f7fc",
+      "ntitle": "wegen dieser szene schießt luke littler gegen martin schindler",
+      "title": "Wegen dieser Szene schießt Luke Littler gegen Martin Schindler",
+      "summary": "Luke Littler stört sich an einer emotionalen Reaktion von Martin Schindler bei der Darts-WM. Er selbst wäre dafür abgestraft worden. Die Ursache für seinen Post dürfte in der Reaktion des britischen TV-Kommentators gelegen haben.",
+      "source": "WELT",
+      "ts": "2026-12-30T22:38:27"
     }
   ],
   "breaking_seen": [
@@ -2623,8 +2479,8 @@
   "last_run": {
     "digest_morning": "2026-12-30",
     "digest_noon": "2026-12-30",
-    "digest_evening": "2026-12-29",
-    "daily": "2026-12-26",
+    "digest_evening": "2026-12-30",
+    "daily": "2026-12-30",
     "weekly": "2026-W51"
   }
 }
